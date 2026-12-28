@@ -54,12 +54,12 @@ const rules: KarabinerRules[] = [
     // Open
     o: {
       // number row
-      1: app('Alacritty'),
+      1: app('Rex'),
       2: app('Zen'),
       3: app('Visual Studio Code'),
       4: app('DBeaver'),
       5: app('Bitwarden'),
-      6: app('YT Music'),
+      6: app('YouTube Music'),
       7: app('Spotify'),
       8: app('Obsidian'),
 
